@@ -1,3 +1,9 @@
+## 2.1.0 (2026-12-09)
+
+### Features
+
+-  Enable useOneOfInterfaces setting ([f2f70](https://github.com/Forsakringskassan/rimfrost-service-oul-management-openapi/commit/f2f70ef0fb60441) Lars Persson)  
+
 ## 2.0.0 (2026-12-09)
 
 ### Breaking changes
