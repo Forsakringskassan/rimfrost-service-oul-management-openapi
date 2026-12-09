@@ -54,3 +54,16 @@ Update the OpenAPI spec (`openapi.yaml`) to add endpoints on the management side
 
 No changes to the handläggare-facing API are required — the sort order is applied transparently on the service side.<br>
 A possible future extension could be to apply different sort order specs to different handläggare.
+
+# FKPOC-1600 — `typId` i Idtyp (2.0.0)
+
+## Bakgrund
+
+Identitet (typ + värde) beskrivs med komponenten `Idtyp { typId, varde }` i Rimfrosts kontrakt. I det här kontraktet hade `Idtyp` i stället snake_case-fältet `typ_id`. Normen och övriga avvikare beskrivs i berättelsen FKPOC-1596.
+
+## Krav
+
+- **IDN-FR-01.1** En identitet (typ + värde) i ett request- eller response-body ska beskrivas med komponenten `Idtyp`, som har de obligatoriska strängfälten `typId` och `varde`.
+- **IDN-FR-01.3** Beskrivningstexter (description, felmeddelanden) ska använda namnen `typId`/`varde`.
+- **IDN-FR-03.1** `Idtyp` ska ha `typId` i stället för `typ_id`. Det gäller alla fält som refererar till `Idtyp`: `handlaggar_id` i `UpdateUppgiftRequest` och `OperativUppgift` samt `individer` i `OperativUppgift`.
+- **IDN-FR-03.2** Kontraktet släpps som en ny major-version (2.0.0) med en CHANGELOG-post som beskriver den brytande ändringen.

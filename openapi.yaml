@@ -1,4 +1,4 @@
-openapi: 3.0.3
+openapi: 3.1.0
 info:
   title: Operativt uppgiftslager API
   version: 1.0.0
@@ -775,17 +775,17 @@ components:
     Idtyp:
       type: object
       properties:
-        typ_id:
+        typId:
           type: string
           description: Unikt ID som identifierar vilken typ av värde som anges
         varde:
           type: string
           description: ID-värde som identifieras av typ
       required:
-        - typ_id
+        - typId
         - varde
       example:
-        typ_id: "4c34906c-03d9-425f-9a1a-062ef6eb88c7"
+        typId: "4c34906c-03d9-425f-9a1a-062ef6eb88c7"
         varde: "19901010-1234"
 
     Erbjudande:
