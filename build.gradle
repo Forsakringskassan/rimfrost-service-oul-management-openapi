@@ -14,6 +14,7 @@ buildscript {
 
   dependencies {
     classpath "se.fk.gradle:gradle-conventions:1.18.3"
+    classpath "org.openapitools:openapi-generator-gradle-plugin:7.26.0"  // TODO: Remove once gradle-conventions ship with a generator of equal or higher version
   }
 }
 
@@ -34,6 +35,7 @@ project("rimfrost-service-oul-management-api-spec",{
 project("rimfrost-service-oul-management-api-jaxrs-spec",{
 	fkOpenApi {
 		generatorName.set("jaxrs-spec")
+        additionalProperties.insert("useOneOfInterfaces", "true")
 	}
 
 	dependencies {
