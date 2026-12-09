@@ -36,6 +36,8 @@ project("rimfrost-service-oul-management-api-jaxrs-spec",{
 	fkOpenApi {
 		generatorName.set("jaxrs-spec")
         additionalProperties.insert("useOneOfInterfaces", "true")
+        // Disable generation of RestApplication that otherwise gets picked up by Quarkus indexing
+        additionalProperties.insert("generateRootResources", "false")
 	}
 
 	dependencies {
