@@ -1,3 +1,23 @@
+## 2.0.0 (2026-12-09)
+
+### Breaking changes
+
+-  rename Idtyp.typ_id to typId (FKPOC-1600) ([cc1e6](https://github.com/Forsakringskassan/rimfrost-service-oul-management-openapi/commit/cc1e6618c289c85) LisaWedin_Ductus)  
+
+### Features
+
+-  rename Idtyp.typ_id to typId (FKPOC-1600) ([cc1e6](https://github.com/Forsakringskassan/rimfrost-service-oul-management-openapi/commit/cc1e6618c289c85) LisaWedin_Ductus)  
+
+### Bug Fixes
+
+-  **deps**  update jackson monorepo ([453da](https://github.com/Forsakringskassan/rimfrost-service-oul-management-openapi/commit/453da6ab8a9a483) renovate[bot])  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([1cb91](https://github.com/Forsakringskassan/rimfrost-service-oul-management-openapi/commit/1cb91a4add186ad) renovate[bot])  
+### Other changes
+
+
 ## 1.4.2 (2026-10-29)
 
 ### Bug Fixes
